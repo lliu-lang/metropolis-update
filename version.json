@@ -1,7 +1,9 @@
 {
-  "version": "1.0.25",
-  "notes": "建造师之星 1.0.25：①修隧道洞门——上一版半圆拱门框的孔没挖通，变成封住路面的灰圆盖，现已改成真正的∩形拱门；山体太窄/不够高做不了隧道的就直接推平山体挖开，只留普通公路；②修「上一步/下一步」「降低」「跟随地形」「街道双向二车道」按钮图标不显示——这几个图标直接内嵌进页面，不再依赖网络；③路侧 30cm 泥带改成更自然的深泥土色，路口处不再拖出斜梯形怪块，圆弧端头外沿也补上一圈泥带；④区划格子的重叠判重加大了容差，减少两格几乎叠一起造成的粗边和漏格。",
-  "file": "https://aka.doubaocdn.com/s/jinkAWfwEI",
-  "sha256": "7c31cc3db6196dedd9d1d0015be6d9858bf16fb5a80de1331537f66d445d3515",
-  "apk": "https://aka.doubaocdn.com/s/KI5LCpepzs"
+  "version": "1.0.26",
+  "versionCode": 25,
+  "url": "https://aka.doubaocdn.com/s/z0n7M1YT6C",
+  "apk": "https://aka.doubaocdn.com/s/JeU8gVyQ2i",
+  "harmony": "https://aka.doubaocdn.com/s/4ITJgvtn8A",
+  "notes": "修区划格子、隧道水泥内衬与挖开矮山、高架泥带、地下视图、画质清晰度、按钮卡顿、隧道深度1.5m",
+  "date": "2026-12-25"
 }
