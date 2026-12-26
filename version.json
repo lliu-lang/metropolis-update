@@ -1,9 +1,9 @@
 {
-  "version": "1.0.50",
-  "versionCode": 49,
-  "apk": "https://aka.doubaocdn.com/s/1RDNLREKZV",
-  "zip": "https://aka.doubaocdn.com/s/KOi1UGQFrh",
-  "html": "https://aka.doubaocdn.com/s/Vh6ATww58F",
-  "notes": "地块格只从紧挨路边开始长，山上和隧道口旁山体不再长格；隧道山皮法线朝上不再发黑；洞门两侧端墙收窄",
+  "version": "1.0.51",
+  "versionCode": 50,
+  "apk": "https://aka.doubaocdn.com/s/QhVj8FVboU",
+  "zip": "https://aka.doubaocdn.com/s/UI8IsyheHs",
+  "html": "https://aka.doubaocdn.com/s/evFXZcCPTs",
+  "notes": "隧道山皮换成独立草地材质不再发黑，中段贴山形、只洞口顶高；洞内水泥内衬提亮，山洞不再是一块黑块",
   "force": false
 }
