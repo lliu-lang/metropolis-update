@@ -1,9 +1,9 @@
 {
-  "version": "1.0.53",
-  "versionCode": 52,
-  "apk": "https://aka.doubaocdn.com/s/1wKjBbmFaV",
-  "zip": "https://aka.doubaocdn.com/s/dtyGU8vVvc",
-  "html": "https://aka.doubaocdn.com/s/1Oo5zc05M8",
-  "notes": "洞口加整面端墙，把开挖出来的沟槽断面封住，从外面只看得到隧道口",
+  "version": "1.0.54",
+  "versionCode": 53,
+  "apk": "https://aka.doubaocdn.com/s/VHrCwB62vG",
+  "zip": "https://aka.doubaocdn.com/s/OnANLM3v1R",
+  "html": "https://aka.doubaocdn.com/s/SPo7Xd5yTt",
+  "notes": "隧道不再整条挖开：山体就是洞顶，只在洞口挖约21m深的洞门段，里面看得到水泥内衷和灯带；取消空中那条深色带",
   "force": false
 }
