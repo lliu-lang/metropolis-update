@@ -1,9 +1,9 @@
 {
-  "version": "1.0.54",
-  "versionCode": 53,
-  "apk": "https://aka.doubaocdn.com/s/VHrCwB62vG",
-  "zip": "https://aka.doubaocdn.com/s/OnANLM3v1R",
-  "html": "https://aka.doubaocdn.com/s/SPo7Xd5yTt",
-  "notes": "隧道不再整条挖开：山体就是洞顶，只在洞口挖约21m深的洞门段，里面看得到水泥内衷和灯带；取消空中那条深色带",
+  "version": "1.0.55",
+  "versionCode": 54,
+  "apk": "https://aka.doubaocdn.com/s/fPlSp1bKsk",
+  "zip": "https://aka.doubaocdn.com/s/fBUX9WzyIS",
+  "html": "https://aka.doubaocdn.com/s/hjiSlUM8Qv",
+  "notes": "隧道段不再削地面（洞筒不再露在草面外），洞口往山体里收紧、只挖洞筒一圈；洞顶改成两道连续灯带；地块格只长在与路面同水平的平地上",
   "force": false
 }
