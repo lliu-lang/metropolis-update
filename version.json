@@ -1,9 +1,9 @@
 {
-  "version": "1.0.51",
-  "versionCode": 50,
-  "apk": "https://aka.doubaocdn.com/s/QhVj8FVboU",
-  "zip": "https://aka.doubaocdn.com/s/UI8IsyheHs",
-  "html": "https://aka.doubaocdn.com/s/evFXZcCPTs",
-  "notes": "隧道山皮换成独立草地材质不再发黑，中段贴山形、只洞口顶高；洞内水泥内衬提亮，山洞不再是一块黑块",
+  "version": "1.0.52",
+  "versionCode": 51,
+  "apk": "https://aka.doubaocdn.com/s/gyU32mioEA",
+  "zip": "https://aka.doubaocdn.com/s/dAquwh7HIc",
+  "html": "https://aka.doubaocdn.com/s/ZO2OJVYk3b",
+  "notes": "山体隧道真开挖贯通：开挖前山高快照＋山皮按原山形盖回，洞顶不再挖坑也不发黑；洞里能真看穿整条洞身",
   "force": false
 }
