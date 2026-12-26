@@ -1,9 +1,8 @@
 {
-  "version": "1.0.57",
-  "versionCode": 56,
-  "apk": "https://aka.doubaocdn.com/s/obramWLKxo",
-  "zip": "https://aka.doubaocdn.com/s/WdpA2V6CDZ",
-  "html": "https://aka.doubaocdn.com/s/4Q5m3X60Lx",
-  "notes": "洞口不再被山封住：洞身地面整段挖空 + 按开挖前山形补盖皮（用地面本体材质，颜色一致）；洞口覆盖必须高过洞筒净高，洞筒不再顶出山坡",
-  "force": false
+  "versionCode": 57,
+  "versionName": "1.0.58",
+  "force": false,
+  "notes": "v1.0.58 隧道改成实心筒直接穿山：洞身里的山体一点不动（山就是洞顶），中间不再放封头，两头打通；洞口只在山体覆盖超过洞筒净高2米的位置开，低的山直接推平当普通公路；洞顶按开挖前原地面高度盖回山皮，山不再被劈开；洞门端墙限高，不再出现跟山一样高的大灰板。",
+  "apkUrl": "https://aka.doubaocdn.com/s/vNhATepzAZ",
+  "htmlUrl": "https://aka.doubaocdn.com/s/SkaJ7VrsOB"
 }
