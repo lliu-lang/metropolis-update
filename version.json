@@ -1,9 +1,9 @@
 {
-  "version": "1.0.52",
-  "versionCode": 51,
-  "apk": "https://aka.doubaocdn.com/s/gyU32mioEA",
-  "zip": "https://aka.doubaocdn.com/s/dAquwh7HIc",
-  "html": "https://aka.doubaocdn.com/s/ZO2OJVYk3b",
-  "notes": "山体隧道真开挖贯通：开挖前山高快照＋山皮按原山形盖回，洞顶不再挖坑也不发黑；洞里能真看穿整条洞身",
+  "version": "1.0.53",
+  "versionCode": 52,
+  "apk": "https://aka.doubaocdn.com/s/1wKjBbmFaV",
+  "zip": "https://aka.doubaocdn.com/s/dtyGU8vVvc",
+  "html": "https://aka.doubaocdn.com/s/1Oo5zc05M8",
+  "notes": "洞口加整面端墙，把开挖出来的沟槽断面封住，从外面只看得到隧道口",
   "force": false
 }
