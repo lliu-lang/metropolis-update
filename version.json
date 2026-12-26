@@ -1,8 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "1.0.58",
-  "force": false,
-  "notes": "v1.0.58 隧道改成实心筒直接穿山：洞身里的山体一点不动（山就是洞顶），中间不再放封头，两头打通；洞口只在山体覆盖超过洞筒净高2米的位置开，低的山直接推平当普通公路；洞顶按开挖前原地面高度盖回山皮，山不再被劈开；洞门端墙限高，不再出现跟山一样高的大灰板。",
-  "apkUrl": "https://aka.doubaocdn.com/s/vNhATepzAZ",
-  "htmlUrl": "https://aka.doubaocdn.com/s/SkaJ7VrsOB"
+  "versionCode": 58,
+  "versionName": "1.0.59",
+  "apkUrl": "https://aka.doubaocdn.com/s/OeZA2MnCoT",
+  "htmlUrl": "https://aka.doubaocdn.com/s/dqgQGFEViJ",
+  "notes": "固定路高自动隧道改为道路区段状态：洞口按地形与固定路高+覆土阈值的真实交点生成；洞身中段山体不动（实心筒穿山），只在洞口前后挖口袋；取消山皮盖板；隧道按长度加价；隧道段参与存档与连通性；新增隧道剖面模式与调试视图。"
 }
