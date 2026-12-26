@@ -1,9 +1,9 @@
 {
-  "version": "1.0.55",
-  "versionCode": 54,
-  "apk": "https://aka.doubaocdn.com/s/fPlSp1bKsk",
-  "zip": "https://aka.doubaocdn.com/s/fBUX9WzyIS",
-  "html": "https://aka.doubaocdn.com/s/hjiSlUM8Qv",
-  "notes": "隧道段不再削地面（洞筒不再露在草面外），洞口往山体里收紧、只挖洞筒一圈；洞顶改成两道连续灯带；地块格只长在与路面同水平的平地上",
+  "version": "1.0.56",
+  "versionCode": 55,
+  "apk": "https://aka.doubaocdn.com/s/wnyq5XhOIV",
+  "zip": "https://aka.doubaocdn.com/s/pL34RCGnU3",
+  "html": "https://aka.doubaocdn.com/s/3DcnHo6Fwv",
+  "notes": "洞口开挖改成平滑漏斗（不再有洞口被山封住、也不再把山劈开）；洞内两侧加 0.2m 高检修道，道路不再与洞底贴成 0 距离",
   "force": false
 }
