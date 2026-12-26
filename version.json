@@ -1,9 +1,9 @@
 {
-  "version": "1.0.56",
-  "versionCode": 55,
-  "apk": "https://aka.doubaocdn.com/s/wnyq5XhOIV",
-  "zip": "https://aka.doubaocdn.com/s/pL34RCGnU3",
-  "html": "https://aka.doubaocdn.com/s/3DcnHo6Fwv",
-  "notes": "洞口开挖改成平滑漏斗（不再有洞口被山封住、也不再把山劈开）；洞内两侧加 0.2m 高检修道，道路不再与洞底贴成 0 距离",
+  "version": "1.0.57",
+  "versionCode": 56,
+  "apk": "https://aka.doubaocdn.com/s/obramWLKxo",
+  "zip": "https://aka.doubaocdn.com/s/WdpA2V6CDZ",
+  "html": "https://aka.doubaocdn.com/s/4Q5m3L60Lx",
+  "notes": "洞口不再被山封住：洞身地面整段挖空+按开挖前山形补供盖皮（用地面本体材质，颜色一致）；洞口覆盖必须高过洞筒净高，洞筒不再顶出山坡",
   "force": false
 }
