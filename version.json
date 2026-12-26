@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "1.0.59",
-  "apkUrl": "https://aka.doubaocdn.com/s/OeZA2MnCoT",
+  "versionCode": 59,
+  "versionName": "1.0.60",
+  "apkUrl": "https://aka.doubaocdn.com/s/sEnHVA5DOs",
   "htmlUrl": "https://aka.doubaocdn.com/s/dqgQGFEViJ",
-  "notes": "固定路高自动隧道改为道路区段状态：洞口按地形与固定路高+覆土阈值的真实交点生成；洞身中段山体不动（实心筒穿山），只在洞口前后挖口袋；取消山皮盖板；隧道按长度加价；隧道段参与存档与连通性；新增隧道剖面模式与调试视图。"
+  "notes": "隧道路灯彻底禁入洞身（洞里只保留洞顶两道连续灯带）；洞口内侧加深色遮断面，从洞口望进去不再看到草地/山体；路口路灯全局最小间距提高到半个灯距，压在车行道或斜交路口沥青上的灯位一律不立杆，斜T字路口不再挤成一堆。"
 }
