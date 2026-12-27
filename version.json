@@ -1,9 +1,9 @@
 {
-  "version": "1.0.71",
-  "versionCode": 70,
-  "notes": "1. 隧道洞内净宽改成人行道外沿 +7cm：人行道整条穿洞过去，不再被封在墙里。\n2. 墙脚紧贴人行道外沿（只留 7cm 施工缝），既不留宽台面，也不挡人行道。\n3. 洞门内径同步改成人行道外沿 +7cm，门框包得住宅。",
-  "apk": "https://aka.doubaocdn.com/s/f3WeWXiR9V",
-  "apkSha256": "705cb75cfc05cdb31e463693199a624ce8d172ddb308cb3f38ecc6d83c05bdd8",
-  "harmony": "https://aka.doubaocdn.com/s/tQfbmb4vjX",
-  "harmonySha256": "80a81a7ab50816e680b3b8300216325a89ba34f97b640b16a33248e92c23d1ee"
+  "version": "1.0.72",
+  "versionCode": 71,
+  "notes": "1. 洞门平面前后多挖的那圈（0.12 格）收到了 0.02 格：以前在洞门外再削一圈地表，从外面看进去就是一圈浅蓝。\n2. 水泥外壳（含两侧实心墙）前后各外探 0.06 格，把洞口那圈挖空补成混凝土门套，从任何角度看都是水泥，不是水。\n3. 人行道仍整条穿洞过去，洞内净宽＝人行道外沿 +7cm。",
+  "apk": "https://aka.doubaocdn.com/s/V0aJ4YAUfH",
+  "apkSha256": "322537eaa0750ba18952ff74bd602e6f4f8eab936771368d661f5b05371021e7",
+  "harmony": "https://aka.doubaocdn.com/s/0O05wDBb5x",
+  "harmonySha256": "bb6beaf5ef559de862c0fb8bb8740c2639045f4c9e27d490980eb8e198f6c58c"
 }
