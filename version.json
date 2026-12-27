@@ -1,9 +1,9 @@
 {
-  "version": "1.0.73",
-  "versionCode": 72,
-  "notes": "1. 洞口两端加封环：水泥内衬拱到外壳拱之间本来是个环形空腔，两端没封，斜着看进去能穿过它看到水面/天空（这就是只有部分隧道口才露出的那两块浅蓝）。现在两端用同材质水泥盘封实。\n2. 地块格防压人行道：路面脚印半径从“人行道外沿 +6cm”加到 +24cm，隧道口、斜接处的地块格不会再压到人行道边。",
-  "apk": "https://aka.doubaocdn.com/s/RDswyUTJFz",
-  "apkSha256": "6d75e0641eea14d10a793a8c62920b8447434e7a981c2a8ae4dbd3fe57ee74f8",
-  "harmony": "https://aka.doubaocdn.com/s/qZLztz2UGs",
-  "harmonySha256": "8d5aa462f247a3cbcb545768a37232c99fb9d890e378cf7b2ffb35dbf2e1478d"
+  "version": "1.0.74",
+  "versionCode": 73,
+  "notes": "1. 洞口自动填土：两侧墙脚到真实地面之间各拉一片土坡裙（土色、真几何，不是贴图），缝隙里看到的是土而不是黑洞/水面。\n2. 洞壁、两侧实心墙、水泥外壳底部从“路面下 0.9 格”加深到 3 格，路面比周围地面高时墙底也不再悬空。",
+  "apk": "https://aka.doubaocdn.com/s/W5JBwxCBVV",
+  "apkSha256": "a8f6fefd212e690b097b1821222fb9018fb5901deabdd9d607d8173465edea2a",
+  "harmony": "https://aka.doubaocdn.com/s/9F81gCJjbh",
+  "harmonySha256": "4b81a1a9ede96acc572630011b69d39eab02e8869af90e4854158d49a1636c20"
 }
