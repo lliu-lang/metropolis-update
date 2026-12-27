@@ -1,9 +1,9 @@
 {
-  "version": "1.0.70",
-  "versionCode": 69,
-  "notes": "1. 隧道改成实心混凝土洞：洞内净宽就是路面宽（+4cm），车到墙脚之间不再留一条 0.87 格的宽台面；墙脚到外壳整块填实，挖开的山体全被包在混凝土里，所以“墙底离路边一大块空”和“壁薄”两个问题一起解决。\n2. 洞门内径改成跟洞内净宽一致（以前门洞比洞大两圈，套不住洞身）。\n3. 挖空范围只往洞门外多走 0.12 格（以前 0.6 格会在门外再刨一个坑，那坑露出来就是浅蓝）。",
-  "apk": "https://aka.doubaocdn.com/s/dAUHEr37Jb",
-  "apkSha256": "af20a53e8e00c1ed5bcf6d3dedb4f5188f81817ea63487e385d54e1d14b38e8e",
-  "harmony": "https://aka.doubaocdn.com/s/B5HX7FQ9lx",
-  "harmonySha256": "da65aceb663064c10ccd2d365847de3b432bd8d7132ceeaef735716ca332bb04"
+  "version": "1.0.71",
+  "versionCode": 70,
+  "notes": "1. 隧道洞内净宽改成人行道外沿 +7cm：人行道整条穿洞过去，不再被封在墙里。\n2. 墙脚紧贴人行道外沿（只留 7cm 施工缝），既不留宽台面，也不挡人行道。\n3. 洞门内径同步改成人行道外沿 +7cm，门框包得住宅。",
+  "apk": "https://aka.doubaocdn.com/s/f3WeWXiR9V",
+  "apkSha256": "705cb75cfc05cdb31e463693199a624ce8d172ddb308cb3f38ecc6d83c05bdd8",
+  "harmony": "https://aka.doubaocdn.com/s/tQfbmb4vjX",
+  "harmonySha256": "80a81a7ab50816e680b3b8300216325a89ba34f97b640b16a33248e92c23d1ee"
 }
