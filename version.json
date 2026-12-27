@@ -1,7 +1,9 @@
 {
-  "versionCode": 63,
-  "versionName": "1.0.64",
-  "apkUrl": "https://aka.doubaocdn.com/s/fUJVZVkJoY",
-  "htmlUrl": "https://aka.doubaocdn.com/s/dqgQGFEViJ",
-  "notes": "石山（喀斯特/花岗岩/石英砂岩/丹霞）隧道也能挖通：山体岩石层跟地表共用同一套洞筒挖空，洞里不再横一片绿/灰地皮、洞口不再漏蓝。洞口口袋缩小、洞内不再开挖，水泥筒身藏进山体。新规则：隧道上方山体超过 50cm 就开挖隧道。"
+  "version": "1.0.65",
+  "versionCode": 64,
+  "notes": "1. 隧道里不再出现花坛与行道树（含洞口一带），旧存档同样清理。\n2. 树枝重做：先按干径算出粗细、枝梢收进树冠，古银杏/红枫/银杏不再冒细长针状枝，树枝看得见。\n3. 针叶林改为马尾松 4/5.6/7.9m、云杉 4.5/6.2/8.9m、红豆杉 2.4/4.6/6.9m、侧柏 4.9/6.7/10.5m，删除杉木、柏木。\n4. 常绿阔叶林香樟 7.4/9.3/13.9m；草坪草结缕草 1-10cm、早熟禾 1-15cm，建造时高度随机。",
+  "apk": "https://aka.doubaocdn.com/s/cz37zsLlBs",
+  "apkSha256": "ddcc53b12826d665089785556bf4f4b43f4a62ca0162647bdd46a71e905a9b57",
+  "harmony": "https://aka.doubaocdn.com/s/fysaVLRKMo",
+  "harmonySha256": "69621a581d28b8482cf299e7ede06a1275600b8ea6aa798aa43ddc59f9585fff"
 }
