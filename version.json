@@ -1,9 +1,9 @@
 {
-  "version": "1.0.81",
-  "versionCode": 80,
-  "notes": "1. 修“山皮压到路面上”：山皮顶点的基准从设计层高度改成剖切后的真实地面；道路走廊内不出山皮。\n2. 跨路的山体格子按 6×6 细分，走廊内的细分块直接压到路面以下，山皮沿路边一刀切齐，不再用一整块 18m 的大三角横在沥青上。\n3. 剖路后立即重铺山皮，避免山皮留在原高度。",
-  "apk": "https://aka.doubaocdn.com/s/bP88XskMPV",
-  "apkSha256": "d9ab217bf4a428272f233693277265e04b1c47c58830b715804dfbcf76a7e0d5",
-  "harmony": "https://aka.doubaocdn.com/s/0mxl2JZV5t",
-  "harmonySha256": "2b10a90bcb8f3abb37710239d94846f4611cbbc14e7d2c29ac54d4600b39de35"
+  "versionCode": 81,
+  "versionName": "1.0.82",
+  "apkUrl": "https://aka.doubaocdn.com/s/evwjSJgVHE",
+  "apkSha256": "c5a976312a300c025ba8ec5898fd9390a71ebbe71093b98f74944f75ead7dc14",
+  "apkSize": 0,
+  "notes": "草坪加密（株距几乎看不出）+ 山皮压路修复(v1.0.81)",
+  "force": false
 }
