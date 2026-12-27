@@ -1,9 +1,9 @@
 {
-  "version": "1.0.75",
-  "versionCode": 74,
-  "notes": "1. 地表挖空半径改成跟洞内净宽一致（人行道外沿 +2cm）：以前挖得比墙大一圈，多挖出来的那圈就是山体与洞壁之间的真空隙，从洞口看得见天空/水面（蓝色空洞）。现在挖出来的空间全部被混凝土包住。\n2. 地块格不再压人行道：以前只看格子中心点，现在整格四角任一点压到路面/人行道就整格剔除，隧道口也不再出现地块盖人行道。",
-  "apk": "https://aka.doubaocdn.com/s/vWofIYI8Ks",
-  "apkSha256": "d1581bb075d8067eae0260dd11987a21a5a5a6db00554272ed1a961eb72a3eaa",
-  "harmony": "https://aka.doubaocdn.com/s/dQqD53Rjk6",
-  "harmonySha256": "56b012cf4e22fcda528ae45d1d6c60a11cbebe10fa731b5f2eabc20ca67c2b7d"
+  "version": "1.0.76",
+  "versionCode": 75,
+  "notes": "1. 洞口加实心路基填土：路面比地面高，路面板底下本来就是一条从洞口能看穿的敲口空腔，斜看过去就是那块浅蓝。现在每个洞口往里探 0.7 格、往外伸 2.2 格、两侧跟人行道外沿齐、顶面紧贴路面下方、往下 4.8 格，填一整块实心土方（真几何），这条路完全堵死。\n2. 地块格改成整格四角判定，不再只看中心点，不会再有格子压到人行道。",
+  "apk": "https://aka.doubaocdn.com/s/WRgtNvuKkY",
+  "apkSha256": "f06a63c1ded6ffebbb6cca48d34518c6b4bbf290a424e36e9db1c1b1e9f7b193",
+  "harmony": "https://aka.doubaocdn.com/s/fSzn3mEV3d",
+  "harmonySha256": "ac414a6b5c08a89685c7980ec25ab99bb12703623e691774bc3c2ed15f42b034"
 }
