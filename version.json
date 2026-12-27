@@ -1,9 +1,9 @@
 {
-  "version": "1.0.68",
-  "versionCode": 67,
-  "notes": "1. 隧道口那两条浅蓝色：根因找到了——洞身内衬两头各往山里退了 0.9 格，洞口最前面那 0.9 格里没有任何内衬和检修道，往下直接是水面/天空。现在只退 0.1，洞口从第一格起就有地面。\n2. 地块格不再压到路面：铺地块格前先算路面脚印（车道+人行道），压到路面的格子一律丢掉，开始划区也不会把车道盖成灰色板块。\n3. 树只许种在地面上：路面（含人行道）、房子占地一律种不上；石头山上种的时候自动带土块+草皮基座。\n4. 草坪草密度加强：一簇草叶 38→66 根、株距 0.18→0.13、一簇 30~38 株，草叶挨着长成整片；狗牙根、早熟禾补上 3 档真实高度，一簇里三档长度轮着出，不再只出一种长度。\n5. 影子改软：圆锥/扇形/多边形边缘自然虚化，不再是一帧一帧的硬方块；整个场景所有物体共用这套软阴影。",
-  "apk": "https://aka.doubaocdn.com/s/UyO9TJyByA",
-  "apkSha256": "cdbaaf4c8bab4247b33d5771a9daae2e9057db9ef468a59e28f6b7c7c57af03b",
-  "harmony": "https://aka.doubaocdn.com/s/TkHgosMk6m",
-  "harmonySha256": "be0faa4f5af1b4e4430bff11c7a34a51eecb956cc170c07cde72c4b45ee26cc2"
+  "version": "1.0.69",
+  "versionCode": 68,
+  "notes": "1. 隧道口蓝区：在洞身内衬外面再加一层外扩 0.45 格的水泥外壳（同材质、双面），视线就算从内衬与山体的细缝穿过去也只会撞到混凝土，不会再看到天空/水面的浅蓝。\n2. 洞口第一格的内衬与检修道已从 0.9 格退距改为 0.1 格，洞口从第一格起就有地面。",
+  "apk": "https://aka.doubaocdn.com/s/NYrqbOOVEm",
+  "apkSha256": "c0ac0390299d4e90cff196af1d700f8d995d7fafa8b41798e91da0ba0a7260cd",
+  "harmony": "https://aka.doubaocdn.com/s/MFYoNrqO2I",
+  "harmonySha256": "4e89e900c783125632a3bbf1a3003feda3b1601cdc37ad1e2e66be02de527196"
 }
