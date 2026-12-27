@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "1.0.63",
-  "apkUrl": "https://aka.doubaocdn.com/s/ajo0gJVVTi",
+  "versionCode": 63,
+  "versionName": "1.0.64",
+  "apkUrl": "https://aka.doubaocdn.com/s/fUJVZVkJoY",
   "htmlUrl": "https://aka.doubaocdn.com/s/dqgQGFEViJ",
-  "notes": "隧道：洞口口袋缩小、洞内不再被开挖，筒身藏进山体，洞口两侧不再漏天空、路面上不再压草皮；内衷两端退进山体。地图预览：选地图/继续游戏/读取城市的缩略图改用游戏内同一套草皮、泥土贴图与水面波纹，跟新版地表画风同步。"
+  "notes": "石山（喀斯特/花岗岩/石英砂岩/丹霞）隧道也能挖通：山体岩石层跟地表共用同一套洞筒挖空，洞里不再横一片绿/灰地皮、洞口不再漏蓝。洞口口袋缩小、洞内不再开挖，水泥筒身藏进山体。新规则：隧道上方山体超过 50cm 就开挖隧道。"
 }
