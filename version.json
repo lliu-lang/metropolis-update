@@ -1,9 +1,9 @@
 {
-  "version": "1.0.74",
-  "versionCode": 73,
-  "notes": "1. 洞口自动填土：两侧墙脚到真实地面之间各拉一片土坡裙（土色、真几何，不是贴图），缝隙里看到的是土而不是黑洞/水面。\n2. 洞壁、两侧实心墙、水泥外壳底部从“路面下 0.9 格”加深到 3 格，路面比周围地面高时墙底也不再悬空。",
-  "apk": "https://aka.doubaocdn.com/s/W5JBwxCBVV",
-  "apkSha256": "a8f6fefd212e690b097b1821222fb9018fb5901deabdd9d607d8173465edea2a",
-  "harmony": "https://aka.doubaocdn.com/s/9F81gCJjbh",
-  "harmonySha256": "4b81a1a9ede96acc572630011b69d39eab02e8869af90e4854158d49a1636c20"
+  "version": "1.0.75",
+  "versionCode": 74,
+  "notes": "1. 地表挖空半径改成跟洞内净宽一致（人行道外沿 +2cm）：以前挖得比墙大一圈，多挖出来的那圈就是山体与洞壁之间的真空隙，从洞口看得见天空/水面（蓝色空洞）。现在挖出来的空间全部被混凝土包住。\n2. 地块格不再压人行道：以前只看格子中心点，现在整格四角任一点压到路面/人行道就整格剔除，隧道口也不再出现地块盖人行道。",
+  "apk": "https://aka.doubaocdn.com/s/vWofIYI8Ks",
+  "apkSha256": "d1581bb075d8067eae0260dd11987a21a5a5a6db00554272ed1a961eb72a3eaa",
+  "harmony": "https://aka.doubaocdn.com/s/dQqD53Rjk6",
+  "harmonySha256": "56b012cf4e22fcda528ae45d1d6c60a11cbebe10fa731b5f2eabc20ca67c2b7d"
 }
