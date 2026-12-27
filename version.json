@@ -1,9 +1,9 @@
 {
-  "versionCode": 81,
-  "versionName": "1.0.82",
-  "apkUrl": "https://aka.doubaocdn.com/s/evwjSJgVHE",
-  "apkSha256": "c5a976312a300c025ba8ec5898fd9390a71ebbe71093b98f74944f75ead7dc14",
+  "versionCode": 82,
+  "versionName": "1.0.83",
+  "apkUrl": "https://aka.doubaocdn.com/s/DWkO32qMFV",
+  "apkSha256": "a75c803a6a078821be7da191cdacb9ec2094b2ff7ae0c1638aab2bebf69d45f3",
   "apkSize": 0,
-  "notes": "草坪加密（株距几乎看不出）+ 山皮压路修复(v1.0.81)",
+  "notes": "山脚坡脚（坡积裙）+ 草坪加密",
   "force": false
 }
