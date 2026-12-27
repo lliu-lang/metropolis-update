@@ -1,9 +1,9 @@
 {
-  "version": "1.0.79",
-  "versionCode": 78,
-  "notes": "1. 洞口岩体断面：在洞门平面上、洞口轮廓以外那一圈做成真正的岩土剖面——上部深褐表土、下面灰色岩层分层着色、带层理，真几何（上一版之前是一张山皮）。\n2. 盾构出土：洞口两侧按出碴堆锥形土堆，带坡角、投阴影。\n3. 地块外沿加 0.22 格厚边，侧面看是有厚度的地基不是纸片。",
-  "apk": "https://aka.doubaocdn.com/s/R8qVyO9faE",
-  "apkSha256": "e5d70816a3987e22f9c1dec982bbb8cfc9cb8d4d26854df71854b75f2e65f0df",
-  "harmony": "https://aka.doubaocdn.com/s/PpUmyingJO",
-  "harmonySha256": "0cc7f01d11e4f7cb1810499bf827079f3812c0aa0938c5bf608e542cd6487fa5"
+  "version": "1.0.80",
+  "versionCode": 79,
+  "notes": "1. 去掉洞口两侧的锥形土堆：挖出来的土不该堆在洞口，已全部移除，洞口只留实心路基填土与岩体断面。\n2. 保留：洞口岩体断面（表土/岩层分层、真几何）、洞口实心路基土方、地块外侧 0.22 格厚边。",
+  "apk": "https://aka.doubaocdn.com/s/wZBPsNKgBZ",
+  "apkSha256": "4959678636ff67e1f0271e55a26c883f5a6485e33fa3109d4eba1021dfdf0087",
+  "harmony": "https://aka.doubaocdn.com/s/5bx56y6SU7",
+  "harmonySha256": "bbf51c833d8feb92b6dc343afcd3751e870b14f83c7b80e494fa45ed00a5bc4c"
 }
