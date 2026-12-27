@@ -1,9 +1,9 @@
 {
-  "version": "1.0.76",
-  "versionCode": 75,
-  "notes": "1. 洞口加实心路基填土：路面比地面高，路面板底下本来就是一条从洞口能看穿的敲口空腔，斜看过去就是那块浅蓝。现在每个洞口往里探 0.7 格、往外伸 2.2 格、两侧跟人行道外沿齐、顶面紧贴路面下方、往下 4.8 格，填一整块实心土方（真几何），这条路完全堵死。\n2. 地块格改成整格四角判定，不再只看中心点，不会再有格子压到人行道。",
-  "apk": "https://aka.doubaocdn.com/s/WRgtNvuKkY",
-  "apkSha256": "f06a63c1ded6ffebbb6cca48d34518c6b4bbf290a424e36e9db1c1b1e9f7b193",
-  "harmony": "https://aka.doubaocdn.com/s/fSzn3mEV3d",
-  "harmonySha256": "ac414a6b5c08a89685c7980ec25ab99bb12703623e691774bc3c2ed15f42b034"
+  "version": "1.0.77",
+  "versionCode": 76,
+  "notes": "1. 洞口土坡裙从“一张面片”改成有厚度的土体：沿路挤出 0.55 格、六面封死、带坡角，从侧面看不再像布或纸壳。\n2. 洞口路基填土方块保留（顶面贴路面底、两侧齐人行道外沿、往里 0.7 格、往外 2.2 格、往下 4.8 格）。",
+  "apk": "https://aka.doubaocdn.com/s/O02BU9czZB",
+  "apkSha256": "eeec94913245d0ad878e73a1af700813c48ae31f79edca14e4f1ab240d85e6ea",
+  "harmony": "https://aka.doubaocdn.com/s/dNWOOsKHUP",
+  "harmonySha256": "2ebf50ea8265aead9d43327eec7ca5ecc471528dfe0db48b66c7e91a5a8bcdaf"
 }
