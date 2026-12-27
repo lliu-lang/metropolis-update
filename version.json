@@ -1,7 +1,7 @@
 {
-  "versionCode": 59,
-  "versionName": "1.0.60",
-  "apkUrl": "https://aka.doubaocdn.com/s/sEnHVA5DOs",
+  "versionCode": 60,
+  "versionName": "1.0.61",
+  "apkUrl": "https://aka.doubaocdn.com/s/xRfAInoUdP",
   "htmlUrl": "https://aka.doubaocdn.com/s/dqgQGFEViJ",
-  "notes": "隧道路灯彻底禁入洞身（洞里只保留洞顶两道连续灯带）；洞口内侧加深色遮断面，从洞口望进去不再看到草地/山体；路口路灯全局最小间距提高到半个灯距，压在车行道或斜交路口沥青上的灯位一律不立杆，斜T字路口不再挤成一堆。"
+  "notes": "隧道洞身改成在着色器里按洞筒体积真正挖空：洞里那段地表整片丢弃，山路从洞里穿过去，从洞外看山依然完整；停用洞内遮断面，可以一眼望到另一头。修复拆路没记历史：拆掉的路不会再被“上一步”一次全吐回来。"
 }
