@@ -1,9 +1,9 @@
 {
-  "version": "1.0.77",
-  "versionCode": 76,
-  "notes": "1. 洞口土坡裙从“一张面片”改成有厚度的土体：沿路挤出 0.55 格、六面封死、带坡角，从侧面看不再像布或纸壳。\n2. 洞口路基填土方块保留（顶面贴路面底、两侧齐人行道外沿、往里 0.7 格、往外 2.2 格、往下 4.8 格）。",
-  "apk": "https://aka.doubaocdn.com/s/O02BU9czZB",
-  "apkSha256": "eeec94913245d0ad878e73a1af700813c48ae31f79edca14e4f1ab240d85e6ea",
-  "harmony": "https://aka.doubaocdn.com/s/dNWOOsKHUP",
-  "harmonySha256": "2ebf50ea8265aead9d43327eec7ca5ecc471528dfe0db48b66c7e91a5a8bcdaf"
+  "version": "1.0.78",
+  "versionCode": 77,
+  "notes": "1. 地块外沿加厚边：沿地块外侧竖直向下 0.22 格（约 77cm），侧面看是一块有厚度的地基，不再是一张纸片。\n2. 盾构出土：隧道洞口两侧按真实出碴把挖出来的土堆成锥形土堆（真几何、带坡角、投阴影），土是在地上的。\n3. 洞壁底部加深到路面下 3 格，洞口路基整块实心土方。",
+  "apk": "https://aka.doubaocdn.com/s/PYONN9I7Vj",
+  "apkSha256": "b92eaa55322aef69bbef5ee17f7f96adfc69f905326995a8c3b369de5dffedf0",
+  "harmony": "https://aka.doubaocdn.com/s/w1lDouo8TU",
+  "harmonySha256": "487d4c2084b1404c9002532da54f88f6c5abd7fe1c6203f5bab58ee526fee1bb"
 }
