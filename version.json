@@ -1,9 +1,9 @@
 {
-  "version": "1.0.78",
-  "versionCode": 77,
-  "notes": "1. 地块外沿加厚边：沿地块外侧竖直向下 0.22 格（约 77cm），侧面看是一块有厚度的地基，不再是一张纸片。\n2. 盾构出土：隧道洞口两侧按真实出碴把挖出来的土堆成锥形土堆（真几何、带坡角、投阴影），土是在地上的。\n3. 洞壁底部加深到路面下 3 格，洞口路基整块实心土方。",
-  "apk": "https://aka.doubaocdn.com/s/PYONN9I7Vj",
-  "apkSha256": "b92eaa55322aef69bbef5ee17f7f96adfc69f905326995a8c3b369de5dffedf0",
-  "harmony": "https://aka.doubaocdn.com/s/w1lDouo8TU",
-  "harmonySha256": "487d4c2084b1404c9002532da54f88f6c5abd7fe1c6203f5bab58ee526fee1bb"
+  "version": "1.0.79",
+  "versionCode": 78,
+  "notes": "1. 洞口岩体断面：在洞门平面上、洞口轮廓以外那一圈做成真正的岩土剖面——上部深褐表土、下面灰色岩层分层着色、带层理，真几何（上一版之前是一张山皮）。\n2. 盾构出土：洞口两侧按出碴堆锥形土堆，带坡角、投阴影。\n3. 地块外沿加 0.22 格厚边，侧面看是有厚度的地基不是纸片。",
+  "apk": "https://aka.doubaocdn.com/s/R8qVyO9faE",
+  "apkSha256": "e5d70816a3987e22f9c1dec982bbb8cfc9cb8d4d26854df71854b75f2e65f0df",
+  "harmony": "https://aka.doubaocdn.com/s/PpUmyingJO",
+  "harmonySha256": "0cc7f01d11e4f7cb1810499bf827079f3812c0aa0938c5bf608e542cd6487fa5"
 }
