@@ -1,9 +1,9 @@
 {
-  "version": "1.0.65",
-  "versionCode": 64,
-  "notes": "1. 隧道里不再出现花坛与行道树（含洞口一带），旧存档同样清理。\n2. 树枝重做：先按干径算出粗细、枝梢收进树冠，古银杏/红枫/银杏不再冒细长针状枝，树枝看得见。\n3. 针叶林改为马尾松 4/5.6/7.9m、云杉 4.5/6.2/8.9m、红豆杉 2.4/4.6/6.9m、侧柏 4.9/6.7/10.5m，删除杉木、柏木。\n4. 常绿阔叶林香樟 7.4/9.3/13.9m；草坪草结缕草 1-10cm、早熟禾 1-15cm，建造时高度随机。",
-  "apk": "https://aka.doubaocdn.com/s/cz37zsLlBs",
-  "apkSha256": "ddcc53b12826d665089785556bf4f4b43f4a62ca0162647bdd46a71e905a9b57",
-  "harmony": "https://aka.doubaocdn.com/s/fysaVLRKMo",
-  "harmonySha256": "69621a581d28b8482cf299e7ede06a1275600b8ea6aa798aa43ddc59f9585fff"
+  "version": "1.0.66",
+  "versionCode": 65,
+  "notes": "1. 隧道里路边到墙底做成零缝隙：检修道宽＝洞壁内表面到人行道外沿，浅蓝缝没有了。\n2. 石山草皮不再按顶点烤色（原来一片片方块/锯齿），改成逐像素噪声成团，山脚草石交界按离地高度碎开并多做两圈埋进草里的裙边，草和石、石山和原地表草自然接上。\n3. 岩面苔藓灌草同样逐像素，山体不再有方块边界，也不再往路面压绿色地皮。",
+  "apk": "https://aka.doubaocdn.com/s/VZnoNWCW8A",
+  "apkSha256": "9e797b862477b7a23a3fc0bf7c9ecd46ac0d0a98c7a2ded5c89b48a7701b5d5a",
+  "harmony": "https://aka.doubaocdn.com/s/yg3lQ1OXxq",
+  "harmonySha256": "e982b6e0b484ca1f05f3b1fb40a851b066363b46e896d074839101d97fa54784"
 }
