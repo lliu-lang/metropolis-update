@@ -1,9 +1,9 @@
 {
-  "version": "1.0.69",
-  "versionCode": 68,
-  "notes": "1. 隧道口蓝区：在洞身内衬外面再加一层外扩 0.45 格的水泥外壳（同材质、双面），视线就算从内衬与山体的细缝穿过去也只会撞到混凝土，不会再看到天空/水面的浅蓝。\n2. 洞口第一格的内衬与检修道已从 0.9 格退距改为 0.1 格，洞口从第一格起就有地面。",
-  "apk": "https://aka.doubaocdn.com/s/NYrqbOOVEm",
-  "apkSha256": "c0ac0390299d4e90cff196af1d700f8d995d7fafa8b41798e91da0ba0a7260cd",
-  "harmony": "https://aka.doubaocdn.com/s/MFYoNrqO2I",
-  "harmonySha256": "4e89e900c783125632a3bbf1a3003feda3b1601cdc37ad1e2e66be02de527196"
+  "version": "1.0.70",
+  "versionCode": 69,
+  "notes": "1. 隧道改成实心混凝土洞：洞内净宽就是路面宽（+4cm），车到墙脚之间不再留一条 0.87 格的宽台面；墙脚到外壳整块填实，挖开的山体全被包在混凝土里，所以“墙底离路边一大块空”和“壁薄”两个问题一起解决。\n2. 洞门内径改成跟洞内净宽一致（以前门洞比洞大两圈，套不住洞身）。\n3. 挖空范围只往洞门外多走 0.12 格（以前 0.6 格会在门外再刨一个坑，那坑露出来就是浅蓝）。",
+  "apk": "https://aka.doubaocdn.com/s/dAUHEr37Jb",
+  "apkSha256": "af20a53e8e00c1ed5bcf6d3dedb4f5188f81817ea63487e385d54e1d14b38e8e",
+  "harmony": "https://aka.doubaocdn.com/s/B5HX7FQ9lx",
+  "harmonySha256": "da65aceb663064c10ccd2d365847de3b432bd8d7132ceeaef735716ca332bb04"
 }
