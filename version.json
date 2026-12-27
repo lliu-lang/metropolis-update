@@ -1,9 +1,9 @@
 {
-  "version": "1.0.72",
-  "versionCode": 71,
-  "notes": "1. 洞门平面前后多挖的那圈（0.12 格）收到了 0.02 格：以前在洞门外再削一圈地表，从外面看进去就是一圈浅蓝。\n2. 水泥外壳（含两侧实心墙）前后各外探 0.06 格，把洞口那圈挖空补成混凝土门套，从任何角度看都是水泥，不是水。\n3. 人行道仍整条穿洞过去，洞内净宽＝人行道外沿 +7cm。",
-  "apk": "https://aka.doubaocdn.com/s/V0aJ4YAUfH",
-  "apkSha256": "322537eaa0750ba18952ff74bd602e6f4f8eab936771368d661f5b05371021e7",
-  "harmony": "https://aka.doubaocdn.com/s/0O05wDBb5x",
-  "harmonySha256": "bb6beaf5ef559de862c0fb8bb8740c2639045f4c9e27d490980eb8e198f6c58c"
+  "version": "1.0.73",
+  "versionCode": 72,
+  "notes": "1. 洞口两端加封环：水泥内衬拱到外壳拱之间本来是个环形空腔，两端没封，斜着看进去能穿过它看到水面/天空（这就是只有部分隧道口才露出的那两块浅蓝）。现在两端用同材质水泥盘封实。\n2. 地块格防压人行道：路面脚印半径从“人行道外沿 +6cm”加到 +24cm，隧道口、斜接处的地块格不会再压到人行道边。",
+  "apk": "https://aka.doubaocdn.com/s/RDswyUTJFz",
+  "apkSha256": "6d75e0641eea14d10a793a8c62920b8447434e7a981c2a8ae4dbd3fe57ee74f8",
+  "harmony": "https://aka.doubaocdn.com/s/qZLztz2UGs",
+  "harmonySha256": "8d5aa462f247a3cbcb545768a37232c99fb9d890e378cf7b2ffb35dbf2e1478d"
 }
