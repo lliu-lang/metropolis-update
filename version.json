@@ -1,9 +1,9 @@
 {
-  "versionCode": 82,
-  "versionName": "1.0.83",
-  "apkUrl": "https://aka.doubaocdn.com/s/DWkO32qMFV",
-  "apkSha256": "a75c803a6a078821be7da191cdacb9ec2094b2ff7ae0c1638aab2bebf69d45f3",
+  "versionCode": 83,
+  "versionName": "1.0.84",
+  "apkUrl": "https://aka.doubaocdn.com/s/bEfV2mBrOl",
+  "apkSha256": "c11654d9a9d63edfc6ea4aa3535026fcaf92ca67e7fd208ba2db765fbc7c2ce7",
   "apkSize": 0,
-  "notes": "山脚坡脚（坡积裙）+ 草坪加密",
+  "notes": "山脚坡脚收边：外沿矮下来贴地、草皮用地表同一张贴图，不再有灰牙和阶梯边",
   "force": false
 }
