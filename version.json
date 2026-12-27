@@ -1,7 +1,7 @@
 {
-  "versionCode": 61,
-  "versionName": "1.0.62",
-  "apkUrl": "https://aka.doubaocdn.com/s/bINugORNKm",
+  "versionCode": 62,
+  "versionName": "1.0.63",
+  "apkUrl": "https://aka.doubaocdn.com/s/ajo0gJVVTi",
   "htmlUrl": "https://aka.doubaocdn.com/s/dqgQGFEViJ",
-  "notes": "隧道洞身挖空范围收到水泥内衷以内，洞口两侧不再漏出天空/海面的浅蓝色缝；路灯加避让半径，不再插在行道树冠或花坛里。"
+  "notes": "隧道：洞口口袋缩小、洞内不再被开挖，筒身藏进山体，洞口两侧不再漏天空、路面上不再压草皮；内衷两端退进山体。地图预览：选地图/继续游戏/读取城市的缩略图改用游戏内同一套草皮、泥土贴图与水面波纹，跟新版地表画风同步。"
 }
