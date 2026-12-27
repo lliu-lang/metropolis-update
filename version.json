@@ -1,7 +1,7 @@
 {
-  "versionCode": 60,
-  "versionName": "1.0.61",
-  "apkUrl": "https://aka.doubaocdn.com/s/xRfAInoUdP",
+  "versionCode": 61,
+  "versionName": "1.0.62",
+  "apkUrl": "https://aka.doubaocdn.com/s/bINugORNKm",
   "htmlUrl": "https://aka.doubaocdn.com/s/dqgQGFEViJ",
-  "notes": "隧道洞身改成在着色器里按洞筒体积真正挖空：洞里那段地表整片丢弃，山路从洞里穿过去，从洞外看山依然完整；停用洞内遮断面，可以一眼望到另一头。修复拆路没记历史：拆掉的路不会再被“上一步”一次全吐回来。"
+  "notes": "隧道洞身挖空范围收到水泥内衷以内，洞口两侧不再漏出天空/海面的浅蓝色缝；路灯加避让半径，不再插在行道树冠或花坛里。"
 }
