@@ -1,1 +1,1 @@
-{"versionCode":93,"versionName":"1.0.94","apkUrl":"https://aka.doubaocdn.com/s/3JXoYVZsrV","apkSha256":"24c186ef701af417170c168a8438134661115b656839d61b94b0e8afc4428cf8","apkSize":9342730,"notes":"v1.0.94：山脚坡积裙改用连续模糊场，山体与草地/地块交界不再是一格一格的V形锯齿；坡脚岩色转线性空间，去掉围一圈的白边","force":false}
+{"versionCode":94,"versionName":"1.0.95","apkUrl":"https://aka.doubaocdn.com/s/3hNm8WEIIj","apkSha256":"69379017cfcddc5c24b9d5cc390e7ec6204f3c1b113d8676b5c2b297a5ee2725","apkSize":9342730,"notes":"v1.0.95：路可以真正架过湖/河了——水面段改按两岸岸顶起拱、桥下保留5m净空，自动出箱梁桥面+桥墩+护栏，桥上不再种行道树","force":false}
