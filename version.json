@@ -1,1 +1,1 @@
-{"versionCode":92,"versionName":"1.0.93","apkUrl":"https://aka.doubaocdn.com/s/p44kvwJZX9","apkSha256":"689771eff34fd3ccd2e49fc2632f9af9609ac4bf1b8170fdbd7bfe5056b963ea","apkSize":9342730,"notes":"v1.0.93：修复固定高度高架桥没有桥墩/护栏/水泥基座；路可跨河自动成桥（桥墩、基座、护栏）；隧道洞顶阈值改对，山体不再被隧道剖成两半；山体挖方削坡改为连续距离场","force":false}
+{"versionCode":93,"versionName":"1.0.94","apkUrl":"https://aka.doubaocdn.com/s/3JXoYVZsrV","apkSha256":"24c186ef701af417170c168a8438134661115b656839d61b94b0e8afc4428cf8","apkSize":9342730,"notes":"v1.0.94：山脚坡积裙改用连续模糊场，山体与草地/地块交界不再是一格一格的V形锯齿；坡脚岩色转线性空间，去掉围一圈的白边","force":false}
