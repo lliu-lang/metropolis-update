@@ -1,9 +1,1 @@
-{
-  "versionCode": 83,
-  "versionName": "1.0.84",
-  "apkUrl": "https://aka.doubaocdn.com/s/bEfV2mBrOl",
-  "apkSha256": "c11654d9a9d63edfc6ea4aa3535026fcaf92ca67e7fd208ba2db765fbc7c2ce7",
-  "apkSize": 0,
-  "notes": "山脚坡脚收边：外沿矮下来贴地、草皮用地表同一张贴图，不再有灰牙和阶梯边",
-  "force": false
-}
+{"versionCode":84,"versionName":"1.0.85","apkUrl":"https://aka.doubaocdn.com/s/mzjOBLupIZ","apkSha256":"1ebb4d800d822b4de7a2f47849cc4bb665ee9a80541f5afd1071d815731f44df","apkSize":9330442,"notes":"隧道口修复：坡脚不再长到路面/洞筒里，人行道能完整穿洞","force":false}
