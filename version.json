@@ -1,1 +1,1 @@
-{"versionCode":84,"versionName":"1.0.85","apkUrl":"https://aka.doubaocdn.com/s/mzjOBLupIZ","apkSha256":"1ebb4d800d822b4de7a2f47849cc4bb665ee9a80541f5afd1071d815731f44df","apkSize":9330442,"notes":"隧道口修复：坡脚不再长到路面/洞筒里，人行道能完整穿洞","force":false}
+{"versionCode":85,"versionName":"1.0.86","apkUrl":"https://aka.doubaocdn.com/s/FGvF2EnGIF","apkSha256":"b2b35c29b8c54d6e4e946ddcab3e5d141165432241482ed73dbce1955e52db43","apkSize":9334538,"notes":"隧道口修复：洞身段不再铺地块格，山头不够高不再当洞顶，山坡不再横压人行道","force":false}
