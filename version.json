@@ -1,1 +1,1 @@
-{"versionCode":86,"versionName":"1.0.87","apkUrl":"https://aka.doubaocdn.com/s/IBeRlepm9I","apkSha256":"3a0b3a6e1287e0827a0cc5145e37a2c4f9972bffd50ba7abd8a8eadbf3d08f49","apkSize":9334538,"notes":"新增存档导出：读取城市面板右上角“导出存档”，存到 手机/下载/建造师之星存档","force":false}
+{"versionCode":87,"versionName":"1.0.88","apkUrl":"https://aka.doubaocdn.com/s/lHmnxDEUvg","apkSha256":"a8e32dfe6f4040da77a5ebb65a0e663e0c4911eb427772da98cbb4f1e1238b52","apkSize":9334242,"notes":"修复隧道口两侧人行道被山体/草皮压住：洞口土丘重做并封口、洞口端墙整板带拱洞、洞内近口地形一并削平","force":false}
