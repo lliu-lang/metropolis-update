@@ -1,1 +1,1 @@
-{"versionCode":91,"versionName":"1.0.92","apkUrl":"https://aka.doubaocdn.com/s/XQcdA7tlsz","apkSha256":"e150657f7d9a82a4a124a04f477a8beba8cd0b4df2e3caec7513c8b900ebdc07","apkSize":9338634,"notes":"v1.0.92：高架桥面外沿补上带立面水泥挡墙（不再只靠片）；固定高度桥按真实净空补桥墩；桥墩身加宽一倍；山脚裙边按岩性上色不再白圈","force":false}
+{"versionCode":92,"versionName":"1.0.93","apkUrl":"https://aka.doubaocdn.com/s/p44kvwJZX9","apkSha256":"689771eff34fd3ccd2e49fc2632f9af9609ac4bf1b8170fdbd7bfe5056b963ea","apkSize":9342730,"notes":"v1.0.93：修复固定高度高架桥没有桥墩/护栏/水泥基座；路可跨河自动成桥（桥墩、基座、护栏）；隧道洞顶阈值改对，山体不再被隧道剖成两半；山体挖方削坡改为连续距离场","force":false}
