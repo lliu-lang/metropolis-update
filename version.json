@@ -1,1 +1,1 @@
-{"versionCode":121,"versionName":"1.2.11","apkUrl":"https://aka.doubaocdn.com/s/dJwKnq5eNm","apkSha256":"58b0862ca5ba9edd0294595d2f4e04a40c56bbbf47bd6b202acce5f7ba538b02","apkSize":9637900,"notes":"v1.2.11：山脚与草地交界——岩根过渡不再压一层纯色暗绿（远看就是一圈深绿锅齿），改成直接采样地表同一张草皮贴图的颜色渐变混入，贴地越近越像草，山脚与地面草皮无缝接上。","force":false}
+{"versionCode":122,"versionName":"1.2.12","apkUrl":"https://aka.doubaocdn.com/s/c4h0shVV0P","apkSha256":"d693fe56070914c250491db6a611fda766e5bec5ece38a10f44ff7e45ee3ceb8","apkSize":9637900,"notes":"v1.2.12：洞口开挖收尾——洞口口袋外沿削剩的残根（只比路面高一点的碎岩尖）直接清平，不再留半高不高的山皮碎块。","force":false}
