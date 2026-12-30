@@ -1,1 +1,1 @@
-{"versionCode":123,"versionName":"1.2.13","apkUrl":"https://aka.doubaocdn.com/s/cf4YMtvaAt","apkSha256":"de797395ee734e598f582a881ffe68d13108bd72c43226e659814b9084940430","apkSize":9637900,"notes":"v1.2.13：洞口覆土坡度——洞顶覆土往外放坡宽度 3.4→6.0 格，从平台到原地面的过渡更缓。","force":false}
+{"versionCode":124,"versionName":"1.2.14","apkUrl":"https://aka.doubaocdn.com/s/A0aCUyzDoV","apkSha256":"d248d1e1a3fc27e0977796bf8c26435ed32d28531d773b1e2848771d210ddd46","apkSize":9637900,"notes":"v1.2.14：洞口草坡抹平——读档或建路后对隧道洞口周边（路面走廊外）的地形高度做邻域松弛，去掉洞口两侧锯齿状暗三角，草坡自然顺下来。","force":false}
