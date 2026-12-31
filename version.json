@@ -1,1 +1,9 @@
-{"versionCode":138,"versionName":"1.2.28","apkUrl":"https://aka.doubaocdn.com/s/sKIv2FCET0","apkSha256":"2b86c7743f3c9e45b7adde0319410e1ce2a92083cb1286cdd6046f087c2295eb","apkSize":9650188,"notes":"v1.2.28：①桥头弧形端头补上 60cm 宽实心水泥基座+栏杆；②栏杆两端立封头竖杆，横管不再悬空收尾；③平路接固定高架时自动拉出引坡（以前 0 米一跳就是桥面，断崖式），纵坡从 10% 放到 6.5%；④平地栏杆基座改成和人行道同高，方便房子贴路边建；⑤基座底面高度改成连续过渡，不再在净空 1.1m 处突然缩进；⑥⑦滚轮/双指缩放改成近距离也敢走大步、最近距离放小，放大后不再“卡住”、能贴到最近。"}
+{
+  "versionCode": 139,
+  "versionName": "1.2.29",
+  "apkUrl": "https://aka.doubaocdn.com/s/qh0WnEZdLd",
+  "apkSha256": "3a734fb8593ecaa61a20ea3ef6bd88a0b5c46a593b2e5082893da1ab9c0e07b2",
+  "apkSize": 9650188,
+  "harmonyUrl": "https://aka.doubaocdn.com/s/HJM9tMN5bm",
+  "notes": "1) 天空改成贴在相机前方的全屏四边形，天边不再有棱线、不再出现白色缺口；2) 云层噪声换成Perlin梯度噪声+域扭曲，去掉格子状云块；3) 触屏双指缩放不再被丢失的手指事件卡死，放大不再中途停住"
+}
